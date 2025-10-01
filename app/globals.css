@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+/* :root {
+  --background: #ffffff;
+  --foreground: #171717;
+} */
+
+/* @theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+} */
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  background: cadetblue;
+  padding: 20px 40px;
+}
+
+main {
+  margin: 40px 40px;
+  justify-items: center;
+}
+
+ul {
+  display: flex;
+}
+
+#link {
+  margin-right: 50px;
+}
+
+a.active {
+  color: #ffffffa1;
+}
+
+a:hover{
+  color: lightgray;
+}
+
+#userLink:hover {
+  color: rgb(84, 0, 252);
+}
+
+.box {
+  width: 380px;
+  background: lightgray;
+  border: 2px solid gray;
+  box-shadow: 2px 3px gray;
+  text-align: center;
+  font-size: 25px;
+  display: inline-block;
+  margin: 15px;
+  padding: 15px;
+}
+
+/* .box:hover{
+  background: lightgray;
+} */
+
+.box-2 {
+  width: 320px;
+  border: 2px solid gray;
+  box-shadow: 2px 3px gray;
+  font-size: 25px;
+  display: inline-block;
+  margin: 10px;
+  padding: 20px;
+}
+
+.input-box {
+  background: rgb(175, 217, 219);
+  padding: 50px 0;
+  text-align: center;
+  width: 50%;
+  height: 400px;
+}
+
+label {
+  width: 100px;
+  display: inline-block;
+}
+
+.input-box input {
+  margin: 30px 0 0 0;
+  background: transparent;
+
+}
+
+input[type="button"] {
+  border-radius: 5px;
+  font-size: 20px;
+  padding: 3.2px 20px;
+  background: cadetblue;
+  cursor: pointer;
+  margin: 30px 0;
+}
+
+.input-box a {
+  font-size: 20px;
+  background: cadetblue;
+  padding: 5px 20px;
+  border-radius: 5px;
+  margin: 30px 0;
+}
+
+#del-btn {
+  background: red;
+  color: #fff;
+}
+
+#edit-btn {
+  background: cadetblue;
+  color: #000;
+  padding: 3.2px 22px;
+  border-radius: 5px;
+}
+
+footer {
+  background: cadetblue;
+  color: #000;
+}
